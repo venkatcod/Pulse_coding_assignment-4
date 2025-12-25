@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Nice product",
+    "descriptionreview": "Good experience overall.",
+    "date": "2024-02-05",
+    "rating": 4,
+    "reviewer": "Another User"
+  },
+  {
+    "title": "Could be better",
+    "descriptionreview": "Some issues but support helps.",
+    "date": "2024-03-12",
+    "rating": 3,
+    "reviewer": "Sample Reviewer"
+  }
+]
